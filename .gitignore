@@ -1,0 +1,12 @@
+# App compilada: se publica como Release en GitHub, no en el código
+Crece.app/
+Crece.zip
+
+# Bases de datos y datos personales (por si alguna vez acaban en esta carpeta)
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Archivos del sistema
+.DS_Store
